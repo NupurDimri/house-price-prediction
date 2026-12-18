@@ -1,0 +1,12 @@
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+flask
+flask-cors
+joblib
+notebook
+ipykernel
+
